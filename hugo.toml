@@ -1,0 +1,4 @@
+baseURL = 'https://sulaiman-mohammed-a.github.io/randomtest'
+locale = 'en-us'
+title = 'My New Hugo Project'
+theme = 'ananke'
