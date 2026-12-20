@@ -4,6 +4,6 @@ title = 'My New Hugo Project'
 theme = 'ananke'
 
 
-caches:
-  images:
-    dir: :cacheDir/images
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
